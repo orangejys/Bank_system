@@ -6,7 +6,7 @@ public class BankAccount {
 
     public BankAccount(int id, long balance) {
         if (id <= 0 || balance < 0) {
-            throw new IllegalArgumentException("неверные данные аккаунта");
+            throw new IllegalArgumentException("неверные данные аккаунта, так как номер счёта должен быть положительным, баланс неотрицательным");
         }
 
 
